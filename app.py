@@ -16,6 +16,6 @@ if file:
     x = np.array(img.resize((224, 224)), dtype="float32")
     score = model.predict(x[None])[0][0]
     if score > 0.5:
-        st.error("Model says: Malignant")
+        st.error("Model says: Malignant(Cancer)")
     else:
-        st.success("Model says: Benign")
+        st.success("Model says: Benign(Mole)
