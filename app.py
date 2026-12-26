@@ -18,4 +18,4 @@ if file:
     if score > 0.5:
         st.error("Model says: Malignant(Cancer)")
     else:
-        st.success("Model says: Benign(Mole)
+        st.success("Model says: Benign(Mole)")
